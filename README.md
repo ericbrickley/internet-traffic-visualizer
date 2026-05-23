@@ -21,6 +21,30 @@ The long-term goal is to make the internet feel alive:
 - Attack storms and outages become visible
 - Global network structure emerges organically
 
+## Current Prototype
+
+The current prototype includes:
+
+- Animated force-directed graph
+- Synthetic traffic simulation
+- Traffic pulse rendering
+- Dynamic node motion
+- Canvas-based rendering
+
+## Quick Start
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Then open:
+
+```text
+http://localhost:5173
+```
+
 ## Planned Features
 
 ### Phase 1 - Local Prototype
@@ -131,10 +155,11 @@ Then progressively replace synthetic traffic with real-world telemetry.
 
 ## Development
 
-Planned structure:
+Current structure:
 
 ```text
 frontend/
+  src/
 backend/
 data/
 docs/
